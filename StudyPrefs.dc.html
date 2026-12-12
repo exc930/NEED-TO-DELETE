@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nursis – Study Preferences</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+@keyframes nx-spin{to{transform:rotate(360deg)}}
+.nx-pill{transform-origin:50% 50%}
+.nx-once{animation:nx-spin .7s cubic-bezier(.25,.8,.3,1) 1}
+@media (prefers-reduced-motion: reduce){.nx-once{animation:none}}
+.mk{display:inline-block;flex-shrink:0;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.mk-caduceus{-webkit-mask-image:url(/_blob/97fd2531b4285b42eb02dbe770461127);mask-image:url(/_blob/97fd2531b4285b42eb02dbe770461127)}
+.mk-arrowc{-webkit-mask-image:url(/_blob/086d9ad76da24922bcf3e9b6585b1a51);mask-image:url(/_blob/086d9ad76da24922bcf3e9b6585b1a51)}
+.mk-bookmark{-webkit-mask-image:url(/_blob/a81a685e77cede832da66555240a0fab);mask-image:url(/_blob/a81a685e77cede832da66555240a0fab)}
+.mk-brain{-webkit-mask-image:url(/_blob/367d293cd3fb92a44e406c87466dcd16);mask-image:url(/_blob/367d293cd3fb92a44e406c87466dcd16)}
+.mk-bulb{-webkit-mask-image:url(/_blob/054e3887be9693585c2c2fdc294b411f);mask-image:url(/_blob/054e3887be9693585c2c2fdc294b411f)}
+.mk-cal{-webkit-mask-image:url(/_blob/debd7303e567abb2716059ce48b03a33);mask-image:url(/_blob/debd7303e567abb2716059ce48b03a33)}
+.mk-chat{-webkit-mask-image:url(/_blob/53337b38da2ade2cbc6fadc5931700f3);mask-image:url(/_blob/53337b38da2ade2cbc6fadc5931700f3)}
+.mk-check{-webkit-mask-image:url(/_blob/97fcc7d274e1ffa7fec7bc21a931e69d);mask-image:url(/_blob/97fcc7d274e1ffa7fec7bc21a931e69d)}
+.mk-clip{-webkit-mask-image:url(/_blob/f41b3cbfba6eff1a02bc0b28f7551f38);mask-image:url(/_blob/f41b3cbfba6eff1a02bc0b28f7551f38)}
+.mk-filter{-webkit-mask-image:url(/_blob/dd88f71ae82090d8cacb0e9bdeb6cbe7);mask-image:url(/_blob/dd88f71ae82090d8cacb0e9bdeb6cbe7)}
+.mk-heartpulse{-webkit-mask-image:url(/_blob/73d063dce5cc621d967baccd0ee3fc32);mask-image:url(/_blob/73d063dce5cc621d967baccd0ee3fc32)}
+.mk-home{-webkit-mask-image:url(/_blob/05d6c7e8a467aaf70fa554fdce96a89b);mask-image:url(/_blob/05d6c7e8a467aaf70fa554fdce96a89b)}
+.mk-layers{-webkit-mask-image:url(/_blob/39c066172b2138dae62ad960e49179b4);mask-image:url(/_blob/39c066172b2138dae62ad960e49179b4)}
+.mk-lock{-webkit-mask-image:url(/_blob/e24a20e25aa5dcf28b12ec2e6c9edb09);mask-image:url(/_blob/e24a20e25aa5dcf28b12ec2e6c9edb09)}
+.mk-lungs{-webkit-mask-image:url(/_blob/b661a8fdc0cb4f6b6e52cde20d7958ed);mask-image:url(/_blob/b661a8fdc0cb4f6b6e52cde20d7958ed)}
+.mk-mic{-webkit-mask-image:url(/_blob/8ee984fb99588321ed307c1bfa56c9d3);mask-image:url(/_blob/8ee984fb99588321ed307c1bfa56c9d3)}
+.mk-openbook{-webkit-mask-image:url(/_blob/98f03aa173978bdbb693fecfbcf17c72);mask-image:url(/_blob/98f03aa173978bdbb693fecfbcf17c72)}
+.mk-pill{-webkit-mask-image:url(/_blob/04e1c1518ce9926ad9be9570f099c177);mask-image:url(/_blob/04e1c1518ce9926ad9be9570f099c177)}
+.mk-recent{-webkit-mask-image:url(/_blob/7a6e23f1e061bb692fdca07934392aca);mask-image:url(/_blob/7a6e23f1e061bb692fdca07934392aca)}
+.mk-search{-webkit-mask-image:url(/_blob/ef50aa9ff5cd33df7b10dc84e7d470fe);mask-image:url(/_blob/ef50aa9ff5cd33df7b10dc84e7d470fe)}
+.mk-user{-webkit-mask-image:url(/_blob/a9e77d08de635bcceacc8c3ce8297ec4);mask-image:url(/_blob/a9e77d08de635bcceacc8c3ce8297ec4)}
+</style>
+</helmet>
+<div style="width: 390px; height: 900px; box-sizing: border-box; display: flex; flex-direction: column; background: {{t.bg}}; font-family: Inter, system-ui, sans-serif; color: {{t.ink}}; overflow: hidden">
+  <header style="position: relative; display: flex; align-items: center; justify-content: center; height: 64px; padding: 8px 16px 0; flex-shrink: 0">
+    <a href="Settings.dc.html" aria-label="Back" style="position: absolute; left: 8px; bottom: 0; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: {{t.ink}}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"></path></svg></a>
+    <h1 style="margin: 0; font-size: 22px; font-weight: 700">Study Preferences</h1>
+  </header>
+  <main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 12px 16px 16px">
+    <section style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{t.gold}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"></path><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"></path></svg>Default Subject</h2>
+      <button type="button" style="display: flex; align-items: center; justify-content: space-between; height: 50px; padding: 0 16px; border: 1px solid {{t.border2}}; border-radius: 14px; background: {{t.surface}}; font-family: inherit; font-size: 16px; font-weight: 500; color: {{t.ink}}; cursor: pointer">Anatomy &amp; Physiology<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{t.ink2}}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+    </section>
+    <span style="height: 1px; background: {{t.border}}"></span>
+    <section style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{t.gold}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"></path><path d="m3 12.5 9 5 9-5"></path><path d="m3 17 9 5 9-5"></path></svg>Preferred Content Style</h2>
+      <sc-for list="{{styles}}" as="o" hint-placeholder-count="4">
+        <button type="button" onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="display: flex; align-items: center; gap: 14px; padding: 10px 14px; border: 1px solid {{o.border}}; border-radius: 14px; background: {{o.bg}}; box-shadow: {{o.shadow}}; text-align: left; font-family: inherit; color: {{t.ink}}; cursor: pointer">
+          <span style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex-shrink: 0; box-sizing: border-box; border-radius: 50%; border: 2px solid {{o.dotRing}}"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{o.dot}}"></span></span>
+          <span style="display: flex; flex-direction: column; gap: 2px">
+            <span style="font-size: 16px; font-weight: 600">{{o.title}}</span>
+            <span style="font-size: 13px; color: {{t.muted}}">{{o.sub}}</span>
+          </span>
+        </button>
+      </sc-for>
+    </section>
+    <span style="height: 1px; background: {{t.border}}"></span>
+    <section style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{t.gold}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Learning Options</h2>
+      <div style="display: flex; flex-direction: column; background: {{t.surface}}; border: 1px solid {{t.border}}; border-radius: 14px">
+        <sc-for list="{{opts}}" as="o" hint-placeholder-count="4">
+          <div style="display: flex; align-items: center; gap: 10px; padding: 1px 6px 1px 14px; border-top: {{o.divider}}">
+            <sc-if value="{{o.flame}}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{t.gold}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6.5-4-10-2 2-2.5 4-2.5 5.5C11 9 10 7.5 10 6c-2.5 2-5 5-5 9a7 7 0 0 0 7 7z"></path></svg></sc-if>
+            <span style="flex: 1; font-size: 15px; font-weight: 500">{{o.label}}</span>
+            <button type="button" onClick="{{o.toggle}}" aria-pressed="{{o.pressed}}" aria-label="{{o.label}}" style="display: flex; align-items: center; justify-content: center; width: 60px; height: 44px; flex-shrink: 0; border: none; background: transparent; padding: 0; cursor: pointer">
+              <span style="display: flex; justify-content: {{o.justify}}; align-items: center; width: 48px; height: 28px; padding: 3px; box-sizing: border-box; border-radius: 999px; background: {{o.track}}"><span style="width: 22px; height: 22px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 1px 3px rgba(0,0,0,0.3)"></span></span>
+            </button>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+    <button type="button" onClick="{{save}}" style="height: 52px; flex-shrink: 0; border: none; border-radius: 999px; background: {{t.primary}}; color: {{t.onPrimary}}; font-family: inherit; font-size: 17px; font-weight: 700; box-shadow: {{t.glow}}; cursor: pointer">{{saveLabel}}</button>
+  </main>
+  <nav aria-label="Main" style="display: flex; justify-content: space-around; align-items: center; height: 78px; padding: 4px 8px 10px; box-sizing: border-box; background: {{t.navTop}}; border-top: 1px solid {{t.border2}}; border-radius: 24px 24px 0 0; flex-shrink: 0">
+    <a href="Main.dc.html" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 76px; padding: 8px 0 10px; text-decoration: none; color: {{t.navInk}}; font-size: 13px; font-weight: 600"><span class="mk mk-home" style="width: 26px; height: 26px; background: {{t.navInk}}"></span>Home</a>
+    <a href="Search.dc.html" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 76px; padding: 8px 0 10px; text-decoration: none; color: {{t.navInk}}; font-size: 13px; font-weight: 600"><span class="mk mk-search" style="width: 26px; height: 26px; background: {{t.navInk}}"></span>Explore</a>
+    <a href="Ask.dc.html" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 76px; padding: 8px 0 10px; text-decoration: none; color: {{t.navInk}}; font-size: 13px; font-weight: 600"><span class="mk mk-chat" style="width: 26px; height: 26px; background: {{t.navInk}}"></span>Ask</a>
+    <a href="Reader.dc.html" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 76px; padding: 8px 0 10px; text-decoration: none; color: {{t.navInk}}; font-size: 13px; font-weight: 600"><span class="mk mk-openbook" style="width: 26px; height: 26px; background: {{t.navInk}}"></span>Library</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark"},"$preview":{"width":390,"height":900}}'>
+class Component extends DCLogic {
+  palette(name) {
+    const dark = { name: 'dark', bg: '#071618', surface: '#0D2427', surface2: '#11302F', ink: '#EAF6F4', ink2: '#C5DBD9', muted: '#93B0AE', border: '#1D3E40', border2: '#2B5557', primary: '#4DD4AC', primaryInk: '#7BE3C3', accent: '#FF6A3D', accentInk: '#FF8A63', accentSoft: '#3A1E14', pillGreen: '#3DBE94', pillOther: '#FFFFFF', askFill: '#0F6E66', askFillInk: '#FFFFFF', askFillMuted: '#CDEDEA', onPrimary: '#03201D', glow: '0 0 0 1px rgba(77,212,172,0.55), 0 0 18px rgba(77,212,172,0.22)', glowSoft: '0 0 14px rgba(77,212,172,0.08)', gold: '#E5C46A', iconInk: '#BFE6E0', heartTile: '#3A1014', heartInk: '#FF7A7A', mark: '#6E5B12', markInk: '#FFF3C4', passage: '#2E2C10', pdfTag: '#261F45', pdfTagInk: '#C3B6FA', inverse: '#EAF6F4', onInverse: '#071618', track: '#24474A', watermark: 'rgba(255,255,255,0.10)', primarySoft: '#123A31', primarySoftInk: '#7BE3C3', apTile: '#3A1014', apIcon: '#FF7A7A', onPrimaryMuted: '#CDEDEA', askFill: 'linear-gradient(150deg, #1C9A7A 0%, #0D5E4B 100%)', askBorder: 'rgba(94,199,166,0.5)', askFillInk: '#FFFFFF', askFillMuted: '#DDF4F1', askIcon: '#FFFFFF', askArrowBg: 'transparent', askArrowInk: '#FFFFFF', askArrowBorder: 'rgba(255,255,255,0.85)', cardFill: 'linear-gradient(150deg, #123437 0%, #0B2427 100%)', featFill: 'linear-gradient(110deg, #0F2F31 0%, #13423F 60%, #0E2B2D 100%)', arrowBg: '#17907F', arrowInk: '#FFFFFF', topicIcon: '#5EC7A6', tileIcon: '#8CDCC2', navInk: '#E6F3F1', navTop: '#0B1F22', img: { logo: '/_blob/721f5da5ec60a52700c66bc52ecdc70e', capsule: '/_blob/2abb997c5a6fbbfba4e9a76a9df1e82e', book: '/_blob/8cfdd02bf6e4079df6f4bd64567b17d9', magnifier: '/_blob/90f3cf5f95e2031ffcfafa7e3258b6a3', lungs: '/_blob/c201bceeb02479898087297f4ac86679', heart: '/_blob/2ce8b4eab09f7fd5a699e6b63078e7db' } };
+    const light = { name: 'light', bg: '#FFFFFF', surface: '#FFFFFF', surface2: '#DCEBE8', ink: '#0B2224', ink2: '#1F3436', muted: '#41585A', border: '#BFD3D0', border2: '#93B5AF', primary: '#0A6E56', primaryInk: '#075B47', accent: '#F0602F', accentInk: '#C2441B', accentSoft: '#FFE6DC', pillGreen: '#1F9A72', pillOther: '#101A19', askFill: '#0A7C74', askFillInk: '#FFFFFF', askFillMuted: '#E3F5F3', onPrimary: '#FFFFFF', glow: '0 0 0 1.5px rgba(10,110,86,0.6), 0 4px 14px rgba(10,110,86,0.16)', glowSoft: '0 2px 10px rgba(11,34,36,0.10)', gold: '#9A7110', iconInk: '#0A7C74', heartTile: '#FDE6E8', heartInk: '#C8374F', mark: '#FFE98A', markInk: '#0B2224', passage: '#FFF4B8', pdfTag: '#EDE9FB', pdfTagInk: '#4B3A9E', inverse: '#0B2224', onInverse: '#FFFFFF', track: '#B7CCCA', watermark: 'rgba(255,255,255,0.16)', primarySoft: '#CDEBDF', primarySoftInk: '#086650', apTile: '#FDE6E8', apIcon: '#C8374F', onPrimaryMuted: '#E3F5F3', askFill: 'linear-gradient(150deg, #E3F5EF 0%, #C4E9DC 100%)', askBorder: '#5FB89C', askFillInk: '#0B2224', askFillMuted: '#1F3436', askIcon: '#0A6E56', askArrowBg: '#0E8A7E', askArrowInk: '#FFFFFF', askArrowBorder: 'transparent', cardFill: 'linear-gradient(150deg, #F6FBFA 0%, #DDEFEA 100%)', featFill: 'linear-gradient(110deg, #E0F4EE 0%, #C2E8DA 100%)', arrowBg: '#0E8A7E', arrowInk: '#FFFFFF', topicIcon: '#0A6E56', tileIcon: '#0A6E56', navInk: '#0B2224', navTop: '#F4FAF8', img: { logo: '/_blob/1511b82dd55286f6636bad3f1e44e0a3', capsule: '/_blob/01d79a86b2108b59b669662c944a1714', book: '/_blob/905186d36c9f309753b2c22294d5099d', magnifier: '/_blob/1fb9bf59be4e109b4b51b7b201ec96f5', lungs: '/_blob/fb5becae7a666066719f9ccbe14753aa', heart: '/_blob/cb3b5490d413a7761a01bdca53be6c72' } };
+    return name === 'light' ? light : dark;
+  }
+  renderVals() {
+    const s = this.state || {};
+    const t = this.palette(this.props.theme ?? 'dark');
+    const style = s.style || 'textbook';
+    const styles = [
+      { key: 'textbook', title: 'Textbook Explanations', sub: 'Detailed, in-depth content' },
+      { key: 'quick', title: 'Quick Answers', sub: 'Concise and focused' },
+      { key: 'flash', title: 'Flashcards', sub: 'Key terms and high-yield facts' },
+      { key: 'case', title: 'Case Studies', sub: 'Apply knowledge to real scenarios' }
+    ].map((o) => {
+      const on = o.key === style;
+      return { ...o, border: on ? t.primary : t.border, shadow: on ? t.glow : 'none', bg: on ? t.surface2 : t.surface, dot: on ? t.primary : 'transparent', dotRing: on ? t.primary : t.muted, pressed: on ? 'true' : 'false', pick: () => this.setState({ style: o.key, saved: false }) };
+    });
+    const opts = [
+      { key: 'resume', label: 'Continue where I left off' },
+      { key: 'history', label: 'Save study history' },
+      { key: 'progress', label: 'Show progress (percent complete)' },
+      { key: 'streak', label: 'Enable study streak' }
+    ].map((o, i) => {
+      const on = s[o.key] ?? true;
+      return { ...o, flame: o.key === 'streak', divider: i === 0 ? 'none' : '1px solid ' + t.border, track: on ? t.primary : t.track, justify: on ? 'flex-end' : 'flex-start', pressed: on ? 'true' : 'false', toggle: () => this.setState({ [o.key]: !on, saved: false }) };
+    });
+    return { t, styles, opts, saveLabel: s.saved ? 'Saved' : 'Save Changes', save: () => this.setState({ saved: true }) };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Textbook PDFs are copyrighted: never commit them
+*.pdf
+*.PDF
+
+.DS_Store
+node_modules/
+.env

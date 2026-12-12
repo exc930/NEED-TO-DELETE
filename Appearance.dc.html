@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nursis – Appearance</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+@keyframes nx-spin{to{transform:rotate(360deg)}}
+.nx-pill{transform-origin:50% 50%}
+.nx-once{animation:nx-spin .7s cubic-bezier(.25,.8,.3,1) 1}
+@media (prefers-reduced-motion: reduce){.nx-once{animation:none}}
+.mk{display:inline-block;flex-shrink:0;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.mk-caduceus{-webkit-mask-image:url(/_blob/97fd2531b4285b42eb02dbe770461127);mask-image:url(/_blob/97fd2531b4285b42eb02dbe770461127)}
+.mk-arrowc{-webkit-mask-image:url(/_blob/086d9ad76da24922bcf3e9b6585b1a51);mask-image:url(/_blob/086d9ad76da24922bcf3e9b6585b1a51)}
+.mk-bookmark{-webkit-mask-image:url(/_blob/a81a685e77cede832da66555240a0fab);mask-image:url(/_blob/a81a685e77cede832da66555240a0fab)}
+.mk-brain{-webkit-mask-image:url(/_blob/367d293cd3fb92a44e406c87466dcd16);mask-image:url(/_blob/367d293cd3fb92a44e406c87466dcd16)}
+.mk-bulb{-webkit-mask-image:url(/_blob/054e3887be9693585c2c2fdc294b411f);mask-image:url(/_blob/054e3887be9693585c2c2fdc294b411f)}
+.mk-cal{-webkit-mask-image:url(/_blob/debd7303e567abb2716059ce48b03a33);mask-image:url(/_blob/debd7303e567abb2716059ce48b03a33)}
+.mk-chat{-webkit-mask-image:url(/_blob/53337b38da2ade2cbc6fadc5931700f3);mask-image:url(/_blob/53337b38da2ade2cbc6fadc5931700f3)}
+.mk-check{-webkit-mask-image:url(/_blob/97fcc7d274e1ffa7fec7bc21a931e69d);mask-image:url(/_blob/97fcc7d274e1ffa7fec7bc21a931e69d)}
+.mk-clip{-webkit-mask-image:url(/_blob/f41b3cbfba6eff1a02bc0b28f7551f38);mask-image:url(/_blob/f41b3cbfba6eff1a02bc0b28f7551f38)}
+.mk-filter{-webkit-mask-image:url(/_blob/dd88f71ae82090d8cacb0e9bdeb6cbe7);mask-image:url(/_blob/dd88f71ae82090d8cacb0e9bdeb6cbe7)}
+.mk-heartpulse{-webkit-mask-image:url(/_blob/73d063dce5cc621d967baccd0ee3fc32);mask-image:url(/_blob/73d063dce5cc621d967baccd0ee3fc32)}
+.mk-home{-webkit-mask-image:url(/_blob/05d6c7e8a467aaf70fa554fdce96a89b);mask-image:url(/_blob/05d6c7e8a467aaf70fa554fdce96a89b)}
+.mk-layers{-webkit-mask-image:url(/_blob/39c066172b2138dae62ad960e49179b4);mask-image:url(/_blob/39c066172b2138dae62ad960e49179b4)}
+.mk-lock{-webkit-mask-image:url(/_blob/e24a20e25aa5dcf28b12ec2e6c9edb09);mask-image:url(/_blob/e24a20e25aa5dcf28b12ec2e6c9edb09)}
+.mk-lungs{-webkit-mask-image:url(/_blob/b661a8fdc0cb4f6b6e52cde20d7958ed);mask-image:url(/_blob/b661a8fdc0cb4f6b6e52cde20d7958ed)}
+.mk-mic{-webkit-mask-image:url(/_blob/8ee984fb99588321ed307c1bfa56c9d3);mask-image:url(/_blob/8ee984fb99588321ed307c1bfa56c9d3)}
+.mk-openbook{-webkit-mask-image:url(/_blob/98f03aa173978bdbb693fecfbcf17c72);mask-image:url(/_blob/98f03aa173978bdbb693fecfbcf17c72)}
+.mk-pill{-webkit-mask-image:url(/_blob/04e1c1518ce9926ad9be9570f099c177);mask-image:url(/_blob/04e1c1518ce9926ad9be9570f099c177)}
+.mk-recent{-webkit-mask-image:url(/_blob/7a6e23f1e061bb692fdca07934392aca);mask-image:url(/_blob/7a6e23f1e061bb692fdca07934392aca)}
+.mk-search{-webkit-mask-image:url(/_blob/ef50aa9ff5cd33df7b10dc84e7d470fe);mask-image:url(/_blob/ef50aa9ff5cd33df7b10dc84e7d470fe)}
+.mk-user{-webkit-mask-image:url(/_blob/a9e77d08de635bcceacc8c3ce8297ec4);mask-image:url(/_blob/a9e77d08de635bcceacc8c3ce8297ec4)}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; display: flex; flex-direction: column; background: {{t.bg}}; font-family: Inter, system-ui, sans-serif; color: {{t.ink}}; overflow: hidden">
+  <header style="position: relative; display: flex; align-items: center; justify-content: center; height: 64px; padding: 8px 16px 0; flex-shrink: 0">
+    <a href="Settings.dc.html" aria-label="Back" style="position: absolute; left: 8px; bottom: 0; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: {{t.ink}}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"></path></svg></a>
+    <h1 style="margin: 0; font-size: 22px; font-weight: 700">Appearance</h1>
+  </header>
+  <main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 22px; padding: 12px 16px 16px">
+    <section style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{t.gold}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Theme</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+        <sc-for list="{{themes}}" as="o" hint-placeholder-count="3">
+          <button type="button" onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="display: flex; flex-direction: column; gap: 8px; padding: 8px 8px 10px; border: 1.5px solid {{o.border}}; border-radius: 14px; background: {{t.surface}}; box-shadow: {{o.shadow}}; font-family: inherit; font-size: 13px; font-weight: 600; color: {{t.ink}}; cursor: pointer">
+            <span style="display: flex; flex-direction: column; gap: 6px; height: 96px; padding: 10px 8px; box-sizing: border-box; border-radius: 10px; background: {{o.bg}}; border: 1px solid {{t.border}}">
+              <span style="width: 55%; height: 7px; border-radius: 4px; background: {{o.accent}}"></span>
+              <span style="height: 20px; border-radius: 6px; background: {{o.card}}"></span>
+              <span style="height: 20px; border-radius: 6px; background: {{o.card}}"></span>
+              <span style="height: 12px; width: 70%; border-radius: 6px; background: {{o.card}}"></span>
+            </span>
+            <span style="text-align: center">{{o.label}}</span>
+          </button>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{t.gold}}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"></path><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"></path></svg>Text size</h2>
+      <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: {{t.surface}}; border: 1px solid {{t.border}}; border-radius: 14px">
+        <button type="button" onClick="{{smaller}}" aria-label="Smaller text" style="width: 48px; height: 44px; border: 1px solid {{t.border2}}; border-radius: 12px; background: {{t.surface2}}; color: {{t.ink}}; font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer">A</button>
+        <span style="font-size: 15px; font-weight: 600; color: {{t.ink2}}">{{sizeLabel}}</span>
+        <button type="button" onClick="{{larger}}" aria-label="Larger text" style="width: 48px; height: 44px; border: 1px solid {{t.border2}}; border-radius: 12px; background: {{t.surface2}}; color: {{t.ink}}; font-family: inherit; font-size: 22px; font-weight: 700; cursor: pointer">A</button>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; background: {{t.surface}}; border-radius: 14px; box-shadow: {{t.glow}}">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: {{t.primaryInk}}">Preview</span>
+        <p style="margin: 0; font-size: {{previewSize}}; line-height: 1.55; color: {{t.ink}}">Oxygenated blood travels from the lungs back to the left atrium of the heart through the pulmonary veins.</p>
+      </div>
+    </section>
+  </main>
+  <nav aria-label="Main" style="display: flex; justify-content: space-around; align-items: center; height: 78px; padding: 4px 8px 10px; box-sizing: border-box; background: {{t.navTop}}; border-top: 1px solid {{t.border2}}; border-radius: 24px 24px 0 0; flex-shrink: 0">
+    <a href="Main.dc.html" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 76px; padding: 8px 0 10px; text-decoration: none; color: {{t.navInk}}; font-size: 13px; font-weight: 600"><span class="mk mk-home" style="width: 26px; height: 26px; background: {{t.navInk}}"></span>Home</a>
+    <a href="Search.dc.html" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 76px; padding: 8px 0 10px; text-decoration: none; color: {{t.navInk}}; font-size: 13px; font-weight: 600"><span class="mk mk-search" style="width: 26px; height: 26px; background: {{t.navInk}}"></span>Explore</a>
+    <a href="Ask.dc.html" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 76px; padding: 8px 0 10px; text-decoration: none; color: {{t.navInk}}; font-size: 13px; font-weight: 600"><span class="mk mk-chat" style="width: 26px; height: 26px; background: {{t.navInk}}"></span>Ask</a>
+    <a href="Reader.dc.html" style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 76px; padding: 8px 0 10px; text-decoration: none; color: {{t.navInk}}; font-size: 13px; font-weight: 600"><span class="mk mk-openbook" style="width: 26px; height: 26px; background: {{t.navInk}}"></span>Library</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  palette(name) {
+    const dark = { name: 'dark', bg: '#071618', surface: '#0D2427', surface2: '#11302F', ink: '#EAF6F4', ink2: '#C5DBD9', muted: '#93B0AE', border: '#1D3E40', border2: '#2B5557', primary: '#4DD4AC', primaryInk: '#7BE3C3', accent: '#FF6A3D', accentInk: '#FF8A63', accentSoft: '#3A1E14', pillGreen: '#3DBE94', pillOther: '#FFFFFF', askFill: '#0F6E66', askFillInk: '#FFFFFF', askFillMuted: '#CDEDEA', onPrimary: '#03201D', glow: '0 0 0 1px rgba(77,212,172,0.55), 0 0 18px rgba(77,212,172,0.22)', glowSoft: '0 0 14px rgba(77,212,172,0.08)', gold: '#E5C46A', iconInk: '#BFE6E0', heartTile: '#3A1014', heartInk: '#FF7A7A', mark: '#6E5B12', markInk: '#FFF3C4', passage: '#2E2C10', pdfTag: '#261F45', pdfTagInk: '#C3B6FA', inverse: '#EAF6F4', onInverse: '#071618', track: '#24474A', watermark: 'rgba(255,255,255,0.10)', primarySoft: '#123A31', primarySoftInk: '#7BE3C3', apTile: '#3A1014', apIcon: '#FF7A7A', onPrimaryMuted: '#CDEDEA', askFill: 'linear-gradient(150deg, #1C9A7A 0%, #0D5E4B 100%)', askBorder: 'rgba(94,199,166,0.5)', askFillInk: '#FFFFFF', askFillMuted: '#DDF4F1', askIcon: '#FFFFFF', askArrowBg: 'transparent', askArrowInk: '#FFFFFF', askArrowBorder: 'rgba(255,255,255,0.85)', cardFill: 'linear-gradient(150deg, #123437 0%, #0B2427 100%)', featFill: 'linear-gradient(110deg, #0F2F31 0%, #13423F 60%, #0E2B2D 100%)', arrowBg: '#17907F', arrowInk: '#FFFFFF', topicIcon: '#5EC7A6', tileIcon: '#8CDCC2', navInk: '#E6F3F1', navTop: '#0B1F22', img: { logo: '/_blob/721f5da5ec60a52700c66bc52ecdc70e', capsule: '/_blob/2abb997c5a6fbbfba4e9a76a9df1e82e', book: '/_blob/8cfdd02bf6e4079df6f4bd64567b17d9', magnifier: '/_blob/90f3cf5f95e2031ffcfafa7e3258b6a3', lungs: '/_blob/c201bceeb02479898087297f4ac86679', heart: '/_blob/2ce8b4eab09f7fd5a699e6b63078e7db' } };
+    const light = { name: 'light', bg: '#FFFFFF', surface: '#FFFFFF', surface2: '#DCEBE8', ink: '#0B2224', ink2: '#1F3436', muted: '#41585A', border: '#BFD3D0', border2: '#93B5AF', primary: '#0A6E56', primaryInk: '#075B47', accent: '#F0602F', accentInk: '#C2441B', accentSoft: '#FFE6DC', pillGreen: '#1F9A72', pillOther: '#101A19', askFill: '#0A7C74', askFillInk: '#FFFFFF', askFillMuted: '#E3F5F3', onPrimary: '#FFFFFF', glow: '0 0 0 1.5px rgba(10,110,86,0.6), 0 4px 14px rgba(10,110,86,0.16)', glowSoft: '0 2px 10px rgba(11,34,36,0.10)', gold: '#9A7110', iconInk: '#0A7C74', heartTile: '#FDE6E8', heartInk: '#C8374F', mark: '#FFE98A', markInk: '#0B2224', passage: '#FFF4B8', pdfTag: '#EDE9FB', pdfTagInk: '#4B3A9E', inverse: '#0B2224', onInverse: '#FFFFFF', track: '#B7CCCA', watermark: 'rgba(255,255,255,0.16)', primarySoft: '#CDEBDF', primarySoftInk: '#086650', apTile: '#FDE6E8', apIcon: '#C8374F', onPrimaryMuted: '#E3F5F3', askFill: 'linear-gradient(150deg, #E3F5EF 0%, #C4E9DC 100%)', askBorder: '#5FB89C', askFillInk: '#0B2224', askFillMuted: '#1F3436', askIcon: '#0A6E56', askArrowBg: '#0E8A7E', askArrowInk: '#FFFFFF', askArrowBorder: 'transparent', cardFill: 'linear-gradient(150deg, #F6FBFA 0%, #DDEFEA 100%)', featFill: 'linear-gradient(110deg, #E0F4EE 0%, #C2E8DA 100%)', arrowBg: '#0E8A7E', arrowInk: '#FFFFFF', topicIcon: '#0A6E56', tileIcon: '#0A6E56', navInk: '#0B2224', navTop: '#F4FAF8', img: { logo: '/_blob/1511b82dd55286f6636bad3f1e44e0a3', capsule: '/_blob/01d79a86b2108b59b669662c944a1714', book: '/_blob/905186d36c9f309753b2c22294d5099d', magnifier: '/_blob/1fb9bf59be4e109b4b51b7b201ec96f5', lungs: '/_blob/fb5becae7a666066719f9ccbe14753aa', heart: '/_blob/cb3b5490d413a7761a01bdca53be6c72' } };
+    return name === 'light' ? light : dark;
+  }
+  renderVals() {
+    const s = this.state || {};
+    const appearance = s.appearance || this.props.theme || 'dark';
+    let sys = 'dark';
+    try { sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (e) {}
+    const t = this.palette(appearance === 'system' ? sys : appearance);
+    const L = this.palette('light');
+    const D = this.palette('dark');
+    const themes = [
+      { key: 'dark', label: 'Dark', bg: D.bg, card: D.surface2, accent: D.primary },
+      { key: 'light', label: 'Light', bg: L.bg, card: '#D6E3E3', accent: L.primary },
+      { key: 'system', label: 'Match device', bg: 'linear-gradient(135deg, #071618 50%, #F1F6F6 50%)', card: 'rgba(120,150,150,0.45)', accent: D.primary }
+    ].map((o) => {
+      const on = o.key === appearance;
+      return { ...o, border: on ? t.primary : t.border, shadow: on ? t.glow : 'none', pressed: on ? 'true' : 'false', pick: () => this.setState({ appearance: o.key }) };
+    });
+    const sizes = [['Small', 13], ['Default', 15], ['Large', 17], ['Extra large', 19]];
+    const size = s.size ?? 1;
+    return {
+      t, themes,
+      sizeLabel: sizes[size][0],
+      previewSize: sizes[size][1] + 'px',
+      smaller: () => this.setState({ size: Math.max(0, size - 1) }),
+      larger: () => this.setState({ size: Math.min(sizes.length - 1, size + 1) })
+    };
+  }
+}
+</script>
+</body>
+</html>

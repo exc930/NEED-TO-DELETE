@@ -1,0 +1,190 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 1070,
+   "title": "Home",
+   "is_interactive": true
+  },
+  "Search.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Explore / Search",
+   "is_interactive": true
+  },
+  "Reader.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Reading view",
+   "is_interactive": true
+  },
+  "Ask.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Ask",
+   "is_interactive": true
+  },
+  "Settings.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 900,
+   "title": "Settings",
+   "is_interactive": true
+  },
+  "StudyPrefs.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 900,
+   "title": "Study Preferences",
+   "is_interactive": true
+  },
+  "Appearance.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Appearance",
+   "is_interactive": true
+  },
+  "MainLight.dc.html": {
+   "x": 0,
+   "y": 1410,
+   "w": 390,
+   "h": 1070,
+   "title": "Home (light)",
+   "is_interactive": true
+  },
+  "SearchLight.dc.html": {
+   "x": 470,
+   "y": 1410,
+   "w": 390,
+   "h": 844,
+   "title": "Explore / Search (light)",
+   "is_interactive": true
+  },
+  "ReaderLight.dc.html": {
+   "x": 940,
+   "y": 1410,
+   "w": 390,
+   "h": 844,
+   "title": "Reading view (light)",
+   "is_interactive": true
+  },
+  "AskLight.dc.html": {
+   "x": 1410,
+   "y": 1410,
+   "w": 390,
+   "h": 844,
+   "title": "Ask (light)",
+   "is_interactive": true
+  },
+  "SettingsLight.dc.html": {
+   "x": 1880,
+   "y": 1410,
+   "w": 390,
+   "h": 900,
+   "title": "Settings (light)",
+   "is_interactive": true
+  },
+  "StudyPrefsLight.dc.html": {
+   "x": 2350,
+   "y": 1410,
+   "w": 390,
+   "h": 900,
+   "title": "Study Preferences (light)",
+   "is_interactive": true
+  },
+  "AppearanceLight.dc.html": {
+   "x": 2820,
+   "y": 1410,
+   "w": 390,
+   "h": 844,
+   "title": "Appearance (light)",
+   "is_interactive": true
+  },
+  "AppIcon.dc.html": {
+   "x": -700,
+   "y": 0,
+   "w": 600,
+   "h": 460,
+   "title": "App icon"
+  },
+  "MainTwo.dc.html": {
+   "x": -490,
+   "y": 560,
+   "w": 390,
+   "h": 1130,
+   "title": "Home — 2 topics available",
+   "is_interactive": true
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-12-12T05:35:00Z",
+  "v": 1
+ },
+ "designSystems": [],
+ "launch": {
+  "view": "canvas"
+ },
+ "noteOrder": [
+  "title",
+  "dark",
+  "sample"
+ ],
+ "notes": {
+  "sample": {
+   "fill": "orange",
+   "text": "Sample content: the text on these screens comes from our chat, not your books yet. Press Play on any screen to click between them. Settings › Appearance switches Light / Dark / Match device live; Study Preferences options are clickable too.",
+   "w": 300,
+   "x": 3290,
+   "y": 0
+  },
+  "title": {
+   "kind": "title1",
+   "maxW": 3210,
+   "text": "Nursis — Dark mode (default)",
+   "w": 240,
+   "x": 0,
+   "y": -300
+  },
+  "dark": {
+   "x": 0,
+   "y": 1100,
+   "text": "Light mode",
+   "kind": "title1",
+   "maxW": 3210
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Search.dc.html",
+  "Reader.dc.html",
+  "Ask.dc.html",
+  "Settings.dc.html",
+  "StudyPrefs.dc.html",
+  "Appearance.dc.html",
+  "MainLight.dc.html",
+  "SearchLight.dc.html",
+  "ReaderLight.dc.html",
+  "AskLight.dc.html",
+  "SettingsLight.dc.html",
+  "StudyPrefsLight.dc.html",
+  "AppearanceLight.dc.html",
+  "AppIcon.dc.html",
+  "MainTwo.dc.html"
+ ],
+ "pages": [],
+ "title": "Nursis app mockup"
+}
