@@ -71,5 +71,5 @@ No photos or illustrations.
 - **Cards**: 16–18px corners, 1px border, soft glow; inner thin vertical dividers between icon and text.
 - **Section dividers**: a line with a centered pill label ("✓ Available now", "🔒 Coming soon").
 - **Available topic**: full-width card — icon tile, divider, topic name, arrow.
-- **Coming-soon topic**: icon, name, lock. Two across; three across as compact cards when there are three.
+- **Coming-soon topics**: compact cards (icon on top, name below, small lock in the corner) in one horizontal row that swipes left/right and snaps card by card; three cards show at a time with the next one peeking in.
 - **Bottom nav**: 4 tabs (Home, Explore, Ask, Library), rounded top corners, glowing underline on the active tab.

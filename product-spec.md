@@ -6,13 +6,20 @@ Nursis answers and searches **only the material the user provides** (textbook PD
 
 ## Topics
 
-| Topic | Status |
-|---|---|
-| Anatomy & Physiology | First — in progress |
-| Fundamentals | Coming soon (likely next) |
-| Med-Surg | Coming soon |
-| Pharmacology | Coming soon |
-| Psych / Mental Health | Coming soon |
+| Topic | Source material | Status |
+|---|---|---|
+| Anatomy & Physiology | OpenStax *Anatomy & Physiology 2e* (2025) | **Indexed** — 15,957 passages |
+| Fundamentals | OpenStax *Fundamentals of Nursing*; Potter & Perry *Fundamentals of Nursing* 12th ed. (private copy, never committed) | Material received |
+| Med-Surg | OpenStax *Medical-Surgical Nursing* | Material received |
+| Pharmacology | OpenStax *Pharmacology for Nurses* | Material received |
+| Psych / Mental Health | OpenStax *Psychiatric-Mental Health Nursing* | Material received |
+| Clinical Nursing Skills | OpenStax *Clinical Nursing Skills* | Material received |
+| Maternal-Newborn | OpenStax *Maternal-Newborn Nursing* | Material received |
+| Nutrition | OpenStax *Nutrition for Nurses* | Material received |
+
+Not used: OpenStax A&P first edition (2013) and its duplicate; a massage-therapy exam chapter.
+
+**Licenses:** A&P 2e is CC BY-SA 4.0; the OpenStax nursing books are CC BY-NC-SA 4.0 (free, non-commercial use with credit to OpenStax). Potter & Perry is copyrighted — personal use only.
 
 Home groups topics under **Available now** and **Coming soon**. An available topic shows only its name (no subtitle). With an odd number of coming-soon topics, they sit three across as compact cards.
 

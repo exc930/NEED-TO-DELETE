@@ -1,0 +1,990 @@
+{
+ "book": {
+  "id": "ap2e",
+  "title": "Anatomy & Physiology 2e",
+  "publisher": "OpenStax",
+  "license": "CC BY-SA 4.0",
+  "topic": "anatomy-physiology",
+  "kind": "textbook"
+ },
+ "chapters": [
+  {
+   "num": "1",
+   "title": "An Introduction to the Human Body",
+   "sections": [
+    {
+     "num": "1.0",
+     "title": "Introduction: Human Body"
+    },
+    {
+     "num": "1.1",
+     "title": "How Structure Determines Function"
+    },
+    {
+     "num": "1.2",
+     "title": "Structural Organization of the Human Body"
+    },
+    {
+     "num": "1.3",
+     "title": "Homeostasis"
+    },
+    {
+     "num": "1.4",
+     "title": "Anatomical Terminology"
+    },
+    {
+     "num": "1.5",
+     "title": "Medical Imaging"
+    }
+   ]
+  },
+  {
+   "num": "2",
+   "title": "The Chemical Level of Organization",
+   "sections": [
+    {
+     "num": "2.0",
+     "title": "Introduction: Chemical Level of Organization"
+    },
+    {
+     "num": "2.1",
+     "title": "Elements and Atoms: The Building Blocks of Matter"
+    },
+    {
+     "num": "2.2",
+     "title": "Chemical Bonds"
+    },
+    {
+     "num": "2.3",
+     "title": "Chemical Reactions"
+    },
+    {
+     "num": "2.4",
+     "title": "Inorganic Compounds Essential to Human Functioning"
+    },
+    {
+     "num": "2.5",
+     "title": "Organic Compounds Essential to Human Functioning"
+    }
+   ]
+  },
+  {
+   "num": "3",
+   "title": "The Cellular Level of Organization",
+   "sections": [
+    {
+     "num": "3.0",
+     "title": "Introduction: Cellular Level of Organization"
+    },
+    {
+     "num": "3.1",
+     "title": "The Cell Membrane"
+    },
+    {
+     "num": "3.2",
+     "title": "The Cytoplasm and Cellular Organelles"
+    },
+    {
+     "num": "3.3",
+     "title": "The Nucleus and DNA Replication"
+    },
+    {
+     "num": "3.4",
+     "title": "Protein Synthesis"
+    },
+    {
+     "num": "3.5",
+     "title": "Cell Growth and Division"
+    },
+    {
+     "num": "3.6",
+     "title": "Cellular Differentiation"
+    }
+   ]
+  },
+  {
+   "num": "4",
+   "title": "The Tissue Level of Organization",
+   "sections": [
+    {
+     "num": "4.0",
+     "title": "Introduction: Tissue Level of Organization"
+    },
+    {
+     "num": "4.1",
+     "title": "Types of Tissues"
+    },
+    {
+     "num": "4.2",
+     "title": "Epithelial Tissue"
+    },
+    {
+     "num": "4.3",
+     "title": "Connective Tissue"
+    },
+    {
+     "num": "4.4",
+     "title": "Muscle Tissue"
+    },
+    {
+     "num": "4.5",
+     "title": "Nervous Tissue"
+    },
+    {
+     "num": "4.6",
+     "title": "Tissue Injury and Aging"
+    }
+   ]
+  },
+  {
+   "num": "5",
+   "title": "The Integumentary System",
+   "sections": [
+    {
+     "num": "5.0",
+     "title": "Introduction: Integumentary System"
+    },
+    {
+     "num": "5.1",
+     "title": "Layers of the Skin"
+    },
+    {
+     "num": "5.2",
+     "title": "Accessory Structures of the Skin"
+    },
+    {
+     "num": "5.3",
+     "title": "Functions of the Integumentary System"
+    },
+    {
+     "num": "5.4",
+     "title": "Diseases, Disorders, and Injuries of the Integumentary System"
+    }
+   ]
+  },
+  {
+   "num": "6",
+   "title": "Bone Tissue and the Skeletal System",
+   "sections": [
+    {
+     "num": "6.0",
+     "title": "Introduction: Bone Tissue and Skeletal System"
+    },
+    {
+     "num": "6.1",
+     "title": "The Functions of the Skeletal System"
+    },
+    {
+     "num": "6.2",
+     "title": "Bone Classification"
+    },
+    {
+     "num": "6.3",
+     "title": "Bone Structure"
+    },
+    {
+     "num": "6.4",
+     "title": "Bone Formation and Development"
+    },
+    {
+     "num": "6.5",
+     "title": "Fractures: Bone Repair"
+    },
+    {
+     "num": "6.6",
+     "title": "Exercise, Nutrition, Hormones, and Bone Tissue"
+    },
+    {
+     "num": "6.7",
+     "title": "Calcium Homeostasis: Interactions of the Skeletal System and Other Organ Systems"
+    }
+   ]
+  },
+  {
+   "num": "7",
+   "title": "Axial Skeleton",
+   "sections": [
+    {
+     "num": "7.0",
+     "title": "Introduction: Axial Skeleton"
+    },
+    {
+     "num": "7.1",
+     "title": "Divisions of the Skeletal System"
+    },
+    {
+     "num": "7.2",
+     "title": "The Skull"
+    },
+    {
+     "num": "7.3",
+     "title": "The Vertebral Column"
+    },
+    {
+     "num": "7.4",
+     "title": "The Thoracic Cage"
+    },
+    {
+     "num": "7.5",
+     "title": "Embryonic Development of the Axial Skeleton"
+    }
+   ]
+  },
+  {
+   "num": "8",
+   "title": "The Appendicular Skeleton",
+   "sections": [
+    {
+     "num": "8.0",
+     "title": "Introduction: Appendicular Skeleton"
+    },
+    {
+     "num": "8.1",
+     "title": "The Pectoral Girdle"
+    },
+    {
+     "num": "8.2",
+     "title": "Bones of the Upper Limb"
+    },
+    {
+     "num": "8.3",
+     "title": "The Pelvic Girdle and Pelvis"
+    },
+    {
+     "num": "8.4",
+     "title": "Bones of the Lower Limb"
+    },
+    {
+     "num": "8.5",
+     "title": "Development of the Appendicular Skeleton"
+    }
+   ]
+  },
+  {
+   "num": "9",
+   "title": "Joints",
+   "sections": [
+    {
+     "num": "9.0",
+     "title": "Introduction: Joints"
+    },
+    {
+     "num": "9.1",
+     "title": "Classification of Joints"
+    },
+    {
+     "num": "9.2",
+     "title": "Fibrous Joints"
+    },
+    {
+     "num": "9.3",
+     "title": "Cartilaginous Joints"
+    },
+    {
+     "num": "9.4",
+     "title": "Synovial Joints"
+    },
+    {
+     "num": "9.5",
+     "title": "Types of Body Movements"
+    },
+    {
+     "num": "9.6",
+     "title": "Anatomy of Selected Synovial Joints"
+    },
+    {
+     "num": "9.7",
+     "title": "Development of Joints"
+    }
+   ]
+  },
+  {
+   "num": "10",
+   "title": "Muscle Tissue",
+   "sections": [
+    {
+     "num": "10.0",
+     "title": "Introduction: Muscle Tissue"
+    },
+    {
+     "num": "10.1",
+     "title": "Overview of Muscle Tissues"
+    },
+    {
+     "num": "10.2",
+     "title": "Skeletal Muscle"
+    },
+    {
+     "num": "10.3",
+     "title": "Muscle Fiber Excitation, Contraction, and Relaxation"
+    },
+    {
+     "num": "10.4",
+     "title": "Nervous System Control of Muscle Tension"
+    },
+    {
+     "num": "10.5",
+     "title": "Types of Muscle Fibers"
+    },
+    {
+     "num": "10.6",
+     "title": "Exercise and Muscle Performance"
+    },
+    {
+     "num": "10.7",
+     "title": "Smooth Muscle Tissue"
+    },
+    {
+     "num": "10.8",
+     "title": "Development and Regeneration of Muscle Tissue"
+    }
+   ]
+  },
+  {
+   "num": "11",
+   "title": "The Muscular System",
+   "sections": [
+    {
+     "num": "11.0",
+     "title": "Introduction: Muscular System"
+    },
+    {
+     "num": "11.1",
+     "title": "The Roles of Agonists, Antagonists, and Synergists"
+    },
+    {
+     "num": "11.2",
+     "title": "The Organization of Muscle Fascicles and Their Role in Generating Force"
+    },
+    {
+     "num": "11.3",
+     "title": "The Criteria Used to Name Skeletal Muscles"
+    },
+    {
+     "num": "11.4",
+     "title": "Axial Muscles of the Head, Neck, and Back"
+    },
+    {
+     "num": "11.5",
+     "title": "Axial Muscles of the Abdominal Wall and Thorax"
+    },
+    {
+     "num": "11.6",
+     "title": "Muscles of the Pectoral Girdle and Upper Limbs"
+    },
+    {
+     "num": "11.7",
+     "title": "Appendicular Muscles of the Pelvic Girdle and Lower Limbs"
+    }
+   ]
+  },
+  {
+   "num": "12",
+   "title": "The Nervous System and Nervous Tissue",
+   "sections": [
+    {
+     "num": "12.0",
+     "title": "Introduction: Nervous System and Nervous Tissue"
+    },
+    {
+     "num": "12.1",
+     "title": "Structure and Function of the Nervous System"
+    },
+    {
+     "num": "12.2",
+     "title": "Nervous Tissue"
+    },
+    {
+     "num": "12.3",
+     "title": "The Function of Nervous Tissue"
+    },
+    {
+     "num": "12.4",
+     "title": "Communication Between Neurons"
+    },
+    {
+     "num": "12.5",
+     "title": "The Action Potential"
+    }
+   ]
+  },
+  {
+   "num": "13",
+   "title": "The Peripheral Nervous System",
+   "sections": [
+    {
+     "num": "13.0",
+     "title": "Introduction: Peripheral Nervous System"
+    },
+    {
+     "num": "13.1",
+     "title": "Sensory Receptors"
+    },
+    {
+     "num": "13.2",
+     "title": "Ganglia and Nerves"
+    },
+    {
+     "num": "13.3",
+     "title": "Spinal and Cranial Nerves"
+    },
+    {
+     "num": "13.4",
+     "title": "Ventral Horn Output and Reflexes"
+    }
+   ]
+  },
+  {
+   "num": "14",
+   "title": "The Central Nervous System",
+   "sections": [
+    {
+     "num": "14.0",
+     "title": "Introduction: Central Nervous System"
+    },
+    {
+     "num": "14.1",
+     "title": "Embryonic Development"
+    },
+    {
+     "num": "14.2",
+     "title": "Blood Flow, the Meninges, and Cerebrospinal Fluid Production and Circulation"
+    },
+    {
+     "num": "14.3",
+     "title": "The Brain"
+    },
+    {
+     "num": "14.4",
+     "title": "The Spinal Cord"
+    },
+    {
+     "num": "14.5",
+     "title": "Sensory and Motor Pathways"
+    },
+    {
+     "num": "14.6",
+     "title": "Testing the Spinal Nerves (Sensory and Motor Exams)"
+    },
+    {
+     "num": "14.7",
+     "title": "The Cranial Nerve Exam"
+    }
+   ]
+  },
+  {
+   "num": "15",
+   "title": "The Special Senses",
+   "sections": [
+    {
+     "num": "15.0",
+     "title": "Introduction: Special Senses"
+    },
+    {
+     "num": "15.1",
+     "title": "Taste"
+    },
+    {
+     "num": "15.2",
+     "title": "Smell"
+    },
+    {
+     "num": "15.3",
+     "title": "Hearing"
+    },
+    {
+     "num": "15.4",
+     "title": "Equilibrium"
+    },
+    {
+     "num": "15.5",
+     "title": "Vision"
+    }
+   ]
+  },
+  {
+   "num": "16",
+   "title": "The Autonomic Nervous System",
+   "sections": [
+    {
+     "num": "16.0",
+     "title": "Introduction: Autonomic Nervous System"
+    },
+    {
+     "num": "16.1",
+     "title": "Divisions of the Autonomic Nervous System"
+    },
+    {
+     "num": "16.2",
+     "title": "Autonomic Reflexes and Homeostasis"
+    },
+    {
+     "num": "16.3",
+     "title": "Central Control"
+    },
+    {
+     "num": "16.4",
+     "title": "Drugs That Affect the Autonomic System"
+    }
+   ]
+  },
+  {
+   "num": "17",
+   "title": "The Endocrine System",
+   "sections": [
+    {
+     "num": "17.0",
+     "title": "Introduction: Endocrine System"
+    },
+    {
+     "num": "17.1",
+     "title": "An Overview of the Endocrine System"
+    },
+    {
+     "num": "17.2",
+     "title": "Hormones"
+    },
+    {
+     "num": "17.3",
+     "title": "The Pituitary Gland and Hypothalamus"
+    },
+    {
+     "num": "17.4",
+     "title": "The Thyroid Gland"
+    },
+    {
+     "num": "17.5",
+     "title": "The Parathyroid Glands"
+    },
+    {
+     "num": "17.6",
+     "title": "The Adrenal Glands"
+    },
+    {
+     "num": "17.7",
+     "title": "The Pineal Gland"
+    },
+    {
+     "num": "17.8",
+     "title": "Gonadal and Placental Hormones"
+    },
+    {
+     "num": "17.9",
+     "title": "The Pancreas"
+    },
+    {
+     "num": "17.10",
+     "title": "Organs with Secondary Endocrine Functions"
+    },
+    {
+     "num": "17.11",
+     "title": "Development and Aging of the Endocrine System"
+    }
+   ]
+  },
+  {
+   "num": "18",
+   "title": "The Cardiovascular System: Blood",
+   "sections": [
+    {
+     "num": "18.0",
+     "title": "Introduction: Cardiovascular System: Blood"
+    },
+    {
+     "num": "18.1",
+     "title": "Functions of Blood"
+    },
+    {
+     "num": "18.2",
+     "title": "Production of the Formed Elements"
+    },
+    {
+     "num": "18.3",
+     "title": "Erythrocytes"
+    },
+    {
+     "num": "18.4",
+     "title": "Leukocytes and Platelets"
+    },
+    {
+     "num": "18.5",
+     "title": "Hemostasis"
+    },
+    {
+     "num": "18.6",
+     "title": "Blood Typing"
+    }
+   ]
+  },
+  {
+   "num": "19",
+   "title": "The Cardiovascular System: The Heart",
+   "sections": [
+    {
+     "num": "19.0",
+     "title": "Introduction: Cardiovascular System: The Heart"
+    },
+    {
+     "num": "19.1",
+     "title": "Heart Anatomy"
+    },
+    {
+     "num": "19.2",
+     "title": "Cardiac Muscle and Electrical Activity"
+    },
+    {
+     "num": "19.3",
+     "title": "Cardiac Cycle"
+    },
+    {
+     "num": "19.4",
+     "title": "Cardiac Physiology"
+    },
+    {
+     "num": "19.5",
+     "title": "Development of the Heart"
+    }
+   ]
+  },
+  {
+   "num": "20",
+   "title": "The Cardiovascular System: Blood Vessels and Circulation",
+   "sections": [
+    {
+     "num": "20.0",
+     "title": "Introduction: Cardiovascular System: Blood Vessels and Circulation"
+    },
+    {
+     "num": "20.1",
+     "title": "Structure and Function of Blood Vessels"
+    },
+    {
+     "num": "20.2",
+     "title": "Blood Flow, Blood Pressure, and Resistance"
+    },
+    {
+     "num": "20.3",
+     "title": "Capillary Exchange"
+    },
+    {
+     "num": "20.4",
+     "title": "Homeostatic Regulation of the Vascular System"
+    },
+    {
+     "num": "20.5",
+     "title": "Circulatory Pathways"
+    },
+    {
+     "num": "20.6",
+     "title": "Development of Blood Vessels and Fetal Circulation"
+    }
+   ]
+  },
+  {
+   "num": "21",
+   "title": "The Lymphatic and Immune System",
+   "sections": [
+    {
+     "num": "21.0",
+     "title": "Introduction: Lymphatic and Immune System"
+    },
+    {
+     "num": "21.1",
+     "title": "Anatomy of the Lymphatic and Immune Systems"
+    },
+    {
+     "num": "21.2",
+     "title": "Barrier Defenses and the Innate Immune Response"
+    },
+    {
+     "num": "21.3",
+     "title": "The Adaptive Immune Response: T Lymphocytes and Their Functional Types"
+    },
+    {
+     "num": "21.4",
+     "title": "The Adaptive Immune Response: B Lymphocytes and Antibodies"
+    },
+    {
+     "num": "21.5",
+     "title": "The Immune Response against Pathogens"
+    },
+    {
+     "num": "21.6",
+     "title": "Diseases Associated with Depressed or Overactive Immune Responses"
+    },
+    {
+     "num": "21.7",
+     "title": "Transplantation and Cancer Immunology"
+    }
+   ]
+  },
+  {
+   "num": "22",
+   "title": "The Respiratory System",
+   "sections": [
+    {
+     "num": "22.0",
+     "title": "Introduction: Respiratory System"
+    },
+    {
+     "num": "22.1",
+     "title": "Organs and Structures of the Respiratory System"
+    },
+    {
+     "num": "22.2",
+     "title": "The Lungs"
+    },
+    {
+     "num": "22.3",
+     "title": "The Process of Breathing"
+    },
+    {
+     "num": "22.4",
+     "title": "Gas Exchange"
+    },
+    {
+     "num": "22.5",
+     "title": "Transport of Gases"
+    },
+    {
+     "num": "22.6",
+     "title": "Modifications in Respiratory Functions"
+    },
+    {
+     "num": "22.7",
+     "title": "Embryonic Development of the Respiratory System"
+    }
+   ]
+  },
+  {
+   "num": "23",
+   "title": "The Digestive System",
+   "sections": [
+    {
+     "num": "23.0",
+     "title": "Introduction: Digestive System"
+    },
+    {
+     "num": "23.1",
+     "title": "Overview of the Digestive System"
+    },
+    {
+     "num": "23.2",
+     "title": "Digestive System Processes and Regulation"
+    },
+    {
+     "num": "23.3",
+     "title": "The Mouth, Pharynx, and Esophagus"
+    },
+    {
+     "num": "23.4",
+     "title": "The Stomach"
+    },
+    {
+     "num": "23.5",
+     "title": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder"
+    },
+    {
+     "num": "23.6",
+     "title": "The Small and Large Intestines"
+    },
+    {
+     "num": "23.7",
+     "title": "Chemical Digestion and Absorption: A Closer Look"
+    }
+   ]
+  },
+  {
+   "num": "24",
+   "title": "Metabolism and Nutrition",
+   "sections": [
+    {
+     "num": "24.0",
+     "title": "Introduction: Metabolism and Nutrition"
+    },
+    {
+     "num": "24.1",
+     "title": "Overview of Metabolic Reactions"
+    },
+    {
+     "num": "24.2",
+     "title": "Carbohydrate Metabolism"
+    },
+    {
+     "num": "24.3",
+     "title": "Lipid Metabolism"
+    },
+    {
+     "num": "24.4",
+     "title": "Protein Metabolism"
+    },
+    {
+     "num": "24.5",
+     "title": "Metabolic States of the Body"
+    },
+    {
+     "num": "24.6",
+     "title": "Energy and Heat Balance"
+    },
+    {
+     "num": "24.7",
+     "title": "Nutrition and Diet"
+    }
+   ]
+  },
+  {
+   "num": "25",
+   "title": "The Urinary System",
+   "sections": [
+    {
+     "num": "25.0",
+     "title": "Introduction: Urinary System"
+    },
+    {
+     "num": "25.1",
+     "title": "Internal and External Anatomy of the Kidney"
+    },
+    {
+     "num": "25.2",
+     "title": "Microscopic Anatomy of the Kidney: Anatomy of the Nephron"
+    },
+    {
+     "num": "25.3",
+     "title": "Physiology of Urine Formation: Overview"
+    },
+    {
+     "num": "25.4",
+     "title": "Physiology of Urine Formation: Glomerular Filtration"
+    },
+    {
+     "num": "25.5",
+     "title": "Physiology of Urine Formation: Tubular Reabsorption and Secretion"
+    },
+    {
+     "num": "25.6",
+     "title": "Physiology of Urine Formation: Medullary Concentration Gradient"
+    },
+    {
+     "num": "25.7",
+     "title": "Physiology of Urine Formation: Regulation of Fluid Volume and Composition"
+    },
+    {
+     "num": "25.8",
+     "title": "Urine Transport and Elimination"
+    },
+    {
+     "num": "25.9",
+     "title": "The Urinary System and Homeostasis"
+    }
+   ]
+  },
+  {
+   "num": "26",
+   "title": "Fluid, Electrolyte, and Acid-Base Balance",
+   "sections": [
+    {
+     "num": "26.0",
+     "title": "Introduction: Fluid, Electrolyte, and Acid-Base Balance"
+    },
+    {
+     "num": "26.1",
+     "title": "Body Fluids and Fluid Compartments"
+    },
+    {
+     "num": "26.2",
+     "title": "Water Balance"
+    },
+    {
+     "num": "26.3",
+     "title": "Electrolyte Balance"
+    },
+    {
+     "num": "26.4",
+     "title": "Acid-Base Balance"
+    },
+    {
+     "num": "26.5",
+     "title": "Disorders of Acid-Base Balance"
+    }
+   ]
+  },
+  {
+   "num": "27",
+   "title": "The Sexual Systems",
+   "sections": [
+    {
+     "num": "27.0",
+     "title": "Introduction: Sexual Systems"
+    },
+    {
+     "num": "27.1",
+     "title": "Anatomy of Sexual Systems"
+    },
+    {
+     "num": "27.2",
+     "title": "Development of Sexual Anatomy"
+    },
+    {
+     "num": "27.3",
+     "title": "Physiology of the Female Sexual System"
+    },
+    {
+     "num": "27.4",
+     "title": "Physiology of the Male Sexual System"
+    },
+    {
+     "num": "27.5",
+     "title": "Physiology of Arousal and Orgasm"
+    }
+   ]
+  },
+  {
+   "num": "28",
+   "title": "Development and Inheritance",
+   "sections": [
+    {
+     "num": "28.0",
+     "title": "Introduction: Development and Inheritance"
+    },
+    {
+     "num": "28.1",
+     "title": "Fertilization"
+    },
+    {
+     "num": "28.2",
+     "title": "Embryonic Development"
+    },
+    {
+     "num": "28.3",
+     "title": "Fetal Development"
+    },
+    {
+     "num": "28.4",
+     "title": "Maternal Changes During Pregnancy, Labor, and Birth"
+    },
+    {
+     "num": "28.5",
+     "title": "Adjustments of the Infant at Birth and Postnatal Stages"
+    },
+    {
+     "num": "28.6",
+     "title": "Lactation"
+    },
+    {
+     "num": "28.7",
+     "title": "Patterns of Inheritance"
+    }
+   ]
+  },
+  {
+   "num": null,
+   "title": "Appendix A. Anatomical Terminology",
+   "sections": []
+  },
+  {
+   "num": null,
+   "title": "Glossary",
+   "sections": []
+  }
+ ]
+}

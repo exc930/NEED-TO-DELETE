@@ -15,6 +15,7 @@ body{margin:0}
 .nx-pill{transform-origin:50% 50%}
 .nx-once{animation:nx-spin .7s cubic-bezier(.25,.8,.3,1) 1}
 @media (prefers-reduced-motion: reduce){.nx-once{animation:none}}
+.nx-rail::-webkit-scrollbar{display:none}
 .mk{display:inline-block;flex-shrink:0;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
 .mk-caduceus{-webkit-mask-image:url(/_blob/97fd2531b4285b42eb02dbe770461127);mask-image:url(/_blob/97fd2531b4285b42eb02dbe770461127)}
 .mk-arrowc{-webkit-mask-image:url(/_blob/086d9ad76da24922bcf3e9b6585b1a51);mask-image:url(/_blob/086d9ad76da24922bcf3e9b6585b1a51)}
@@ -39,7 +40,7 @@ body{margin:0}
 .mk-user{-webkit-mask-image:url(/_blob/a9e77d08de635bcceacc8c3ce8297ec4);mask-image:url(/_blob/a9e77d08de635bcceacc8c3ce8297ec4)}
 </style>
 </helmet>
-<div style="width: 390px; height: 1070px; box-sizing: border-box; display: flex; flex-direction: column; background: {{t.bg}}; font-family: Inter, system-ui, sans-serif; color: {{t.ink}}; overflow: hidden">
+<div style="width: 390px; height: 1080px; box-sizing: border-box; display: flex; flex-direction: column; background: {{t.bg}}; font-family: Inter, system-ui, sans-serif; color: {{t.ink}}; overflow: hidden">
   <header style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 18px 14px 8px">
     <div style="display: flex; align-items: center; gap: 8px; padding-left: 4px">
       <span class="mk mk-caduceus" role="img" aria-label="Caduceus" style="width: 38px; height: 48px; background: {{t.primary}}; filter: drop-shadow(0 0 6px rgba(77,212,172,0.35))"></span>
@@ -53,7 +54,7 @@ body{margin:0}
     <a href="Settings.dc.html" ref="{{settingsLink}}" tabindex="-1" aria-hidden="true" style="display: none">Settings</a>
   </header>
 
-  <main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 6px 10px 14px; height: 934px; width: 370px">
+  <main style="flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 6px 10px 14px; height: 944px; width: 370px">
     <label style="display: flex; align-items: center; gap: 10px; height: 48px; flex-shrink: 0; padding: 0 8px 0 16px; box-sizing: border-box; background: {{t.cardFill}}; border-radius: 16px; box-shadow: {{t.glow}}">
       <span class="mk mk-search" style="width: 22px; height: 22px; background: {{t.ink}}"></span>
       <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search Nursis</span>
@@ -99,32 +100,44 @@ body{margin:0}
         <span style="display: flex; align-items: center; gap: 8px; padding: 6px 16px; border-radius: 999px; border: 1px solid {{t.border2}}; background: {{t.cardFill}}; font-size: 14px; font-weight: 600; color: {{t.ink}}"><span class="mk mk-lock" style="width: 18px; height: 18px; background: {{t.ink}}"></span>Coming soon</span>
         <span style="flex: 1; height: 1px; background: {{t.border2}}"></span>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
-        <div style="display: flex; align-items: center; gap: 6px; padding: 10px; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}">
-          <span class="mk mk-clip" style="width: 26px; height: 26px; background: {{t.topicIcon}}"></span>
-          <span style="flex: 1; min-width: 0; font-size: 13px; font-weight: 700; line-height: 1.25">Fundamentals</span>
-          <span style="width: 1px; height: 26px; background: {{t.border2}}"></span>
-          <span class="mk mk-lock" style="width: 16px; height: 16px; background: {{t.muted}}"></span>
-        </div>
-        <div style="display: flex; align-items: center; gap: 6px; padding: 10px; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}">
-          <span class="mk mk-heartpulse" style="width: 26px; height: 26px; background: {{t.topicIcon}}"></span>
-          <span style="flex: 1; min-width: 0; font-size: 13px; font-weight: 700; line-height: 1.25">Med-Surg</span>
-          <span style="width: 1px; height: 26px; background: {{t.border2}}"></span>
-          <span class="mk mk-lock" style="width: 16px; height: 16px; background: {{t.muted}}"></span>
-        </div>
-        <div style="display: flex; align-items: center; gap: 6px; padding: 10px; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}">
-          <span class="mk mk-pill" style="width: 26px; height: 26px; background: {{t.topicIcon}}"></span>
-          <span style="flex: 1; min-width: 0; font-size: 13px; font-weight: 700; line-height: 1.25">Pharmacology</span>
-          <span style="width: 1px; height: 26px; background: {{t.border2}}"></span>
-          <span class="mk mk-lock" style="width: 16px; height: 16px; background: {{t.muted}}"></span>
-        </div>
-        <div style="display: flex; align-items: center; gap: 6px; padding: 10px; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}">
-          <span class="mk mk-brain" style="width: 26px; height: 26px; background: {{t.topicIcon}}"></span>
-          <span style="flex: 1; min-width: 0; font-size: 13px; font-weight: 700; line-height: 1.25">Psych / Mental Health</span>
-          <span style="width: 1px; height: 26px; background: {{t.border2}}"></span>
-          <span class="mk mk-lock" style="width: 16px; height: 16px; background: {{t.muted}}"></span>
-        </div>
+      <div class="nx-rail" role="list" aria-label="Coming soon topics" style="display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 10px; margin: 0 -10px; padding: 2px 10px 6px; scrollbar-width: none">
+          <div style="position: relative; flex: 0 0 108px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 6px 12px; box-sizing: border-box; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}; text-align: center">
+            <span style="position: absolute; top: 8px; right: 8px; display: flex"><span class="mk mk-lock" style="width: 15px; height: 15px; background: {{t.muted}}"></span></span>
+            <span class="mk mk-clip" style="width: 32px; height: 32px; background: {{t.topicIcon}}"></span>
+            <span style="font-size: 13px; font-weight: 700; line-height: 1.25">Fundamentals</span>
+          </div>
+          <div style="position: relative; flex: 0 0 108px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 6px 12px; box-sizing: border-box; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}; text-align: center">
+            <span style="position: absolute; top: 8px; right: 8px; display: flex"><span class="mk mk-lock" style="width: 15px; height: 15px; background: {{t.muted}}"></span></span>
+            <span class="mk mk-heartpulse" style="width: 32px; height: 32px; background: {{t.topicIcon}}"></span>
+            <span style="font-size: 13px; font-weight: 700; line-height: 1.25">Med-Surg</span>
+          </div>
+          <div style="position: relative; flex: 0 0 108px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 6px 12px; box-sizing: border-box; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}; text-align: center">
+            <span style="position: absolute; top: 8px; right: 8px; display: flex"><span class="mk mk-lock" style="width: 15px; height: 15px; background: {{t.muted}}"></span></span>
+            <span class="mk mk-pill" style="width: 32px; height: 32px; background: {{t.topicIcon}}"></span>
+            <span style="font-size: 13px; font-weight: 700; line-height: 1.25">Pharmacology</span>
+          </div>
+          <div style="position: relative; flex: 0 0 108px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 6px 12px; box-sizing: border-box; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}; text-align: center">
+            <span style="position: absolute; top: 8px; right: 8px; display: flex"><span class="mk mk-lock" style="width: 15px; height: 15px; background: {{t.muted}}"></span></span>
+            <span class="mk mk-brain" style="width: 32px; height: 32px; background: {{t.topicIcon}}"></span>
+            <span style="font-size: 13px; font-weight: 700; line-height: 1.25">Psych / Mental Health</span>
+          </div>
+          <div style="position: relative; flex: 0 0 108px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 6px 12px; box-sizing: border-box; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}; text-align: center">
+            <span style="position: absolute; top: 8px; right: 8px; display: flex"><span class="mk mk-lock" style="width: 15px; height: 15px; background: {{t.muted}}"></span></span>
+            <span class="mk mk-check" style="width: 32px; height: 32px; background: {{t.topicIcon}}"></span>
+            <span style="font-size: 13px; font-weight: 700; line-height: 1.25">Clinical Nursing Skills</span>
+          </div>
+          <div style="position: relative; flex: 0 0 108px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 6px 12px; box-sizing: border-box; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}; text-align: center">
+            <span style="position: absolute; top: 8px; right: 8px; display: flex"><span class="mk mk-lock" style="width: 15px; height: 15px; background: {{t.muted}}"></span></span>
+            <span class="mk mk-user" style="width: 32px; height: 32px; background: {{t.topicIcon}}"></span>
+            <span style="font-size: 13px; font-weight: 700; line-height: 1.25">Maternal-Newborn</span>
+          </div>
+          <div style="position: relative; flex: 0 0 108px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 6px 12px; box-sizing: border-box; background: {{t.cardFill}}; border: 1px solid {{t.border2}}; border-radius: 16px; box-shadow: {{t.glowSoft}}; text-align: center">
+            <span style="position: absolute; top: 8px; right: 8px; display: flex"><span class="mk mk-lock" style="width: 15px; height: 15px; background: {{t.muted}}"></span></span>
+            <span class="mk mk-bulb" style="width: 32px; height: 32px; background: {{t.topicIcon}}"></span>
+            <span style="font-size: 13px; font-weight: 700; line-height: 1.25">Nutrition</span>
+          </div>
       </div>
+
     </div>
 
     <div style="display: flex; flex-direction: column; gap: 10px">
@@ -168,7 +181,7 @@ body{margin:0}
   </nav>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark"},"$preview":{"width":390,"height":1070}}'>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark"},"$preview":{"width":390,"height":1080}}'>
 class Component extends DCLogic {
   palette(name) {
     const dark = { name: 'dark', bg: '#071618', surface: '#0D2427', surface2: '#11302F', ink: '#EAF6F4', ink2: '#C5DBD9', muted: '#93B0AE', border: '#1D3E40', border2: '#2B5557', primary: '#4DD4AC', primaryInk: '#7BE3C3', accent: '#FF6A3D', accentInk: '#FF8A63', accentSoft: '#3A1E14', pillGreen: '#3DBE94', pillOther: '#FFFFFF', askFill: '#0F6E66', askFillInk: '#FFFFFF', askFillMuted: '#CDEDEA', onPrimary: '#03201D', glow: '0 0 0 1px rgba(77,212,172,0.55), 0 0 18px rgba(77,212,172,0.22)', glowSoft: '0 0 14px rgba(77,212,172,0.08)', gold: '#E5C46A', iconInk: '#BFE6E0', heartTile: '#3A1014', heartInk: '#FF7A7A', mark: '#6E5B12', markInk: '#FFF3C4', passage: '#2E2C10', pdfTag: '#261F45', pdfTagInk: '#C3B6FA', inverse: '#EAF6F4', onInverse: '#071618', track: '#24474A', watermark: 'rgba(255,255,255,0.10)', primarySoft: '#123A31', primarySoftInk: '#7BE3C3', apTile: '#3A1014', apIcon: '#FF7A7A', onPrimaryMuted: '#CDEDEA', askFill: 'linear-gradient(150deg, #1C9A7A 0%, #0D5E4B 100%)', askBorder: 'rgba(94,199,166,0.5)', askFillInk: '#FFFFFF', askFillMuted: '#DDF4F1', askIcon: '#FFFFFF', askArrowBg: 'transparent', askArrowInk: '#FFFFFF', askArrowBorder: 'rgba(255,255,255,0.85)', cardFill: 'linear-gradient(150deg, #123437 0%, #0B2427 100%)', featFill: 'linear-gradient(110deg, #0F2F31 0%, #13423F 60%, #0E2B2D 100%)', arrowBg: '#17907F', arrowInk: '#FFFFFF', topicIcon: '#5EC7A6', tileIcon: '#8CDCC2', navInk: '#E6F3F1', navTop: '#0B1F22', img: { logo: '/_blob/721f5da5ec60a52700c66bc52ecdc70e', capsule: '/_blob/2abb997c5a6fbbfba4e9a76a9df1e82e', book: '/_blob/8cfdd02bf6e4079df6f4bd64567b17d9', magnifier: '/_blob/90f3cf5f95e2031ffcfafa7e3258b6a3', lungs: '/_blob/c201bceeb02479898087297f4ac86679', heart: '/_blob/2ce8b4eab09f7fd5a699e6b63078e7db' } };

@@ -6,7 +6,7 @@
    "x": 0,
    "y": 0,
    "w": 390,
-   "h": 1070,
+   "h": 1080,
    "title": "Home",
    "is_interactive": true
   },
@@ -60,15 +60,15 @@
   },
   "MainLight.dc.html": {
    "x": 0,
-   "y": 1410,
+   "y": 1420,
    "w": 390,
-   "h": 1070,
+   "h": 1080,
    "title": "Home (light)",
    "is_interactive": true
   },
   "SearchLight.dc.html": {
    "x": 470,
-   "y": 1410,
+   "y": 1420,
    "w": 390,
    "h": 844,
    "title": "Explore / Search (light)",
@@ -76,7 +76,7 @@
   },
   "ReaderLight.dc.html": {
    "x": 940,
-   "y": 1410,
+   "y": 1420,
    "w": 390,
    "h": 844,
    "title": "Reading view (light)",
@@ -84,7 +84,7 @@
   },
   "AskLight.dc.html": {
    "x": 1410,
-   "y": 1410,
+   "y": 1420,
    "w": 390,
    "h": 844,
    "title": "Ask (light)",
@@ -92,7 +92,7 @@
   },
   "SettingsLight.dc.html": {
    "x": 1880,
-   "y": 1410,
+   "y": 1420,
    "w": 390,
    "h": 900,
    "title": "Settings (light)",
@@ -100,7 +100,7 @@
   },
   "StudyPrefsLight.dc.html": {
    "x": 2350,
-   "y": 1410,
+   "y": 1420,
    "w": 390,
    "h": 900,
    "title": "Study Preferences (light)",
@@ -108,7 +108,7 @@
   },
   "AppearanceLight.dc.html": {
    "x": 2820,
-   "y": 1410,
+   "y": 1420,
    "w": 390,
    "h": 844,
    "title": "Appearance (light)",
@@ -125,7 +125,7 @@
    "x": -490,
    "y": 560,
    "w": 390,
-   "h": 1130,
+   "h": 1170,
    "title": "Home — 2 topics available",
    "is_interactive": true
   }
@@ -161,7 +161,7 @@
   },
   "dark": {
    "x": 0,
-   "y": 1100,
+   "y": 1110,
    "text": "Light mode",
    "kind": "title1",
    "maxW": 3210
